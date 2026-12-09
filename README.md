@@ -101,3 +101,7 @@ failure reason). `run_index.csv` lists all runs, including one failed run
 - [docs/PI_API_SPEC.md](docs/PI_API_SPEC.md): Pi HTTP API
 - [docs/DASHBOARD_TO_PI_MAPPING.md](docs/DASHBOARD_TO_PI_MAPPING.md): how dashboard calls map to the Pi
 - [docs/FAILURE_SEMANTICS.md](docs/FAILURE_SEMANTICS.md): disconnects, reboots, abort vs. emergency stop
+
+## License
+
+[MIT](LICENSE)
