@@ -1,0 +1,30 @@
+{
+  "run_id": "20251230_214959",
+  "date": "2025-12-30",
+  "operator": "Dean Shen",
+
+  "material": "granite",
+  "environment": "indoor",
+  "location_notes": "Trial 3, Experiment 1 (normal indoor conditions)",
+
+  "grinding": {
+    "method": "manual",
+    "duration_seconds": 230,
+    "notes": "Standard grinding procedure"
+  },
+
+  "sampling": {
+    "sensor": "PMS5003",
+    "sampling_rate_hz": 2,
+    "data_format": "CSV"
+  },
+
+  "outcome": {
+    "result": "PASS",
+    "baseline_valid": true,
+    "scientific_window_detected": true,
+    "failure_reason": null
+  },
+
+  "notes": "Baseline mean: 50.2 µg/m³, std: 1.23. Weather: Fog, 11°C, 82% humidity."
+}

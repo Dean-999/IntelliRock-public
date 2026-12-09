@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IntelliRock - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h1 class="logo">IntelliRock</h1>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="index.html" class="nav-item active" data-page="dashboard">
+                <div class="nav-icon-circle">
+                    <img src="images/home.svg" alt="Dashboard" class="nav-icon">
+                </div>
+                <span class="nav-text">Dashboard</span>
+            </a>
+            <a href="../feedback/index.html" class="nav-item" data-page="feedback">
+                <div class="nav-icon-circle">
+                    <img src="images/feedback.svg" alt="Feedback" class="nav-icon">
+                </div>
+                <span class="nav-text">Feedback</span>
+            </a>
+            <a href="../configuration/index.html" class="nav-item" data-page="configuration">
+                <div class="nav-icon-circle">
+                    <img src="images/configuration.svg" alt="Configuration" class="nav-icon">
+                </div>
+                <span class="nav-text">configuration</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-container">
+        <!-- Top Status Bar -->
+        <header class="status-bar">
+            <div class="status-item">
+                <div class="status-label">Connection Status</div>
+                <div class="status-value">
+                    <span class="status-dot green" id="connection-status-dot"></span>
+                    <span id="connection-status">Connected</span>
+                </div>
+            </div>
+            <div class="status-item">
+                <div class="status-label">System Mode</div>
+                <div class="status-value">
+                    <span class="status-dot gray" id="system-mode-dot"></span>
+                    <span id="system-mode">Idle</span>
+                </div>
+            </div>
+            <div class="status-item">
+                <div class="status-label">Key Sensor</div>
+                <div class="status-value">
+                    <span class="status-dot green" id="key-sensor-dot"></span>
+                    <span id="key-sensor">PMS5003</span> <span id="pm-value"></span>
+                </div>
+            </div>
+            <div class="status-item user-profile">
+                <img src="images/avatar.svg" alt="User" class="profile-pic">
+                <span class="profile-name">Dean</span>
+            </div>
+        </header>
+
+        <!-- Device Control Area -->
+        <div class="device-control-area">
+            <h2 class="section-title">Device Control</h2>
+            
+            <div class="control-cards">
+                <!-- Alarm Status Card -->
+                <div class="control-card alarm-card">
+                    <div class="card-title-row">
+                        <h3 class="card-title">Adaptive Alarm</h3>
+                        <span class="status-dot green" id="alarm-led"></span>
+                        <span class="status-text" id="alarm-state-text">SAFE</span>
+                    </div>
+                    <div class="alarm-content">
+                        <div class="alarm-main-status safe" id="alarm-badge">
+                            SAFE
+                        </div>
+                        <div class="alarm-metrics">
+                            <div class="metric-row">
+                                <span class="metric-label">PM2.5 Level</span>
+                                <div>
+                                    <span class="metric-value" id="alarm-pm25">--</span>
+                                    <span class="metric-unit">μg/m³</span>
+                                </div>
+                            </div>
+                            <div class="metric-row small">
+                                <span class="metric-label">Thresholds (Caut/Alert)</span>
+                                <span class="metric-value" id="alarm-thresholds">-- / --</span>
+                            </div>
+                             <div class="metric-row small">
+                                <span class="metric-label">Vision Level</span>
+                                <span class="metric-value" id="alarm-vision">--</span>
+                            </div>
+                        </div>
+                        <div class="alarm-reason" id="alarm-reason">
+                            Waiting for system data...
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Environmental & Optical Context Card -->
+                <div class="control-card context-card">
+                    <div class="card-title-row">
+                        <h3 class="card-title">Environmental &amp; Optical Context</h3>
+                        <span class="status-dot green" id="context-integrity-dot"></span>
+                        <span class="status-text" id="context-integrity-status">VALID</span>
+                    </div>
+                    <div class="context-display">
+                        <div class="context-section">
+                            <div class="context-section-title">Environmental Parameters</div>
+                            <div class="context-row">
+                                <span class="context-key">Temperature</span>
+                                <span class="context-value" id="context-temp-value">22.1 °C</span>
+                                <span class="context-state" id="context-temp-state">STABLE</span>
+                            </div>
+                            <div class="context-row">
+                                <span class="context-key">Relative Humidity</span>
+                                <span class="context-value" id="context-humidity-value">48.2 %</span>
+                                <span class="context-state" id="context-humidity-state">STABLE</span>
+                            </div>
+                            <div class="context-row context-row-secondary">
+                                <span class="context-key">Pressure</span>
+                                <span class="context-value" id="context-pressure-value">1012.6 hPa</span>
+                                <span class="context-state" id="context-pressure-state">STABLE</span>
+                            </div>
+                        </div>
+                        <div class="context-section">
+                            <div class="context-section-title">Optical Parameters</div>
+                            <div class="context-row">
+                                <span class="context-key">Light Level</span>
+                                <span class="context-value" id="context-light-value">312 lux</span>
+                            </div>
+                            <div class="context-row">
+                                <span class="context-key">Light Change</span>
+                                <span class="context-value" id="context-light-delta">Δ 1.8 lux / 5 s</span>
+                            </div>
+                            <div class="context-row">
+                                <span class="context-key">Optical Stability</span>
+                                <span class="context-value context-status" id="context-light-status">CONSISTENT</span>
+                            </div>
+                        </div>
+                        <div class="context-integrity">
+                            <span class="context-integrity-label">Environment Integrity:</span>
+                            <span class="context-integrity-value" id="context-integrity-summary">VALID</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Servo System Card -->
+                <div class="control-card servo-card">
+                    <div class="card-title-row">
+                        <h3 class="card-title">Servo System</h3>
+                        <span class="status-dot red" id="servo-led"></span>
+                        <span class="status-text" id="servo-status">READY</span>
+                    </div>
+                    <div class="servo-display">
+                        <div class="servo-status-display">
+                            <div class="servo-state-indicator" id="servo-state-indicator">READY</div>
+                            <div class="servo-position" id="servo-position">Position: 0 cm</div>
+                        </div>
+                        <div class="servo-linear-progress">
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill" id="servo-progress-bar" style="width: 0%"></div>
+                            </div>
+                            <div class="progress-markers">
+                                <span>0%</span>
+                                <span class="progress-value" id="servo-progress-value">0%</span>
+                                <span>100%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn-forward" id="servo-forward">Forward</button>
+                        <button class="btn btn-backward" id="servo-backward">Backward</button>
+                    </div>
+                </div>
+
+                <!-- Material Context (Vision Side Valve) Card -->
+                <div class="control-card material-card">
+                    <div class="card-title-row">
+                        <h3 class="card-title">Material Context (Vision Side Valve)</h3>
+                        <span class="status-dot gray" id="material-status-dot"></span>
+                        <span class="status-text" id="material-consistency-status">UNKNOWN</span>
+                    </div>
+                    <div class="material-display">
+                        <!-- Material Classification Section -->
+                        <div class="material-section">
+                            <div class="material-section-title">Material Classification</div>
+                            <div class="material-row">
+                                <span class="material-key">Label</span>
+                                <span class="material-value" id="material-label">--</span>
+                            </div>
+                            <div class="material-row">
+                                <span class="material-key">Confidence</span>
+                                <span class="material-value" id="material-confidence">--%</span>
+                            </div>
+                            <div class="material-row material-row-secondary">
+                                <span class="material-key">Mode</span>
+                                <span class="material-value" id="material-mode">--</span>
+                            </div>
+                        </div>
+
+                        <!-- Prior Information Section -->
+                        <div class="material-section">
+                            <div class="material-section-title">Prior Information</div>
+                            <div class="material-row">
+                                <span class="material-key">Family</span>
+                                <span class="material-value" id="material-family">--</span>
+                            </div>
+                            <div class="material-row">
+                                <span class="material-key">Dust Tendency</span>
+                                <span class="material-value" id="material-dust-tendency">--</span>
+                            </div>
+                            <div class="material-row">
+                                <span class="material-key">Expected Pattern</span>
+                                <span class="material-value material-pattern" id="material-pattern">--</span>
+                            </div>
+                            <div class="material-row">
+                                <span class="material-key">Evidence</span>
+                                <span class="material-value">
+                                    <span class="evidence-badge" id="material-evidence">--</span>
+                                </span>
+                            </div>
+                            <div class="material-row material-row-secondary">
+                                <span class="material-key">References</span>
+                                <span class="material-value material-refs" id="material-refs">--</span>
+                            </div>
+                        </div>
+
+                        <!-- Consistency Check Section -->
+                        <div class="material-section">
+                            <div class="material-section-title">Consistency Check</div>
+                            <div class="material-consistency-badge" id="material-consistency-badge">
+                                UNKNOWN
+                            </div>
+                            <div class="material-consistency-reason" id="material-consistency-reason">
+                                Waiting for data...
+                            </div>
+                            <div class="material-consistency-action" id="material-consistency-action">
+                                --
+                            </div>
+                        </div>
+
+                        <!-- Override Controls Section -->
+                        <div class="material-section material-override-section">
+                            <div class="material-section-title">Override Controls (Testing)</div>
+                            <div class="material-override-controls">
+                                <select id="material-override-select" class="material-select">
+                                    <option value="">Select material...</option>
+                                    <option value="granite">Granite</option>
+                                    <option value="basalt">Basalt</option>
+                                    <option value="sandstone">Sandstone</option>
+                                    <option value="limestone">Limestone</option>
+                                    <option value="shale">Shale</option>
+                                    <option value="marble">Marble</option>
+                                    <option value="quartzite">Quartzite</option>
+                                    <option value="slate">Slate</option>
+                                    <option value="gneiss">Gneiss</option>
+                                    <option value="concrete">Concrete / Engineered Stone</option>
+                                    <option value="iron_ore">Iron Ore</option>
+                                    <option value="copper_ore">Copper Ore</option>
+                                    <option value="bauxite">Bauxite</option>
+                                    <option value="coal">Coal</option>
+                                    <option value="gold_ore">Gold Ore</option>
+                                    <option value="lead_zinc_ore">Lead-Zinc Ore</option>
+                                    <option value="manganese_ore">Manganese Ore</option>
+                                    <option value="dolomite">Dolomite</option>
+                                    <option value="gypsum">Gypsum</option>
+                                    <option value="phosphate_rock">Phosphate Rock</option>
+                                    <option value="feldspar">Feldspar</option>
+                                    <option value="talc">Talc</option>
+                                </select>
+                                <input type="number" id="material-override-confidence" 
+                                       class="material-input" 
+                                       placeholder="Confidence" 
+                                       min="0" max="1" step="0.05" value="0.85">
+                                <button class="btn btn-override" id="material-apply-override">Apply</button>
+                                <button class="btn btn-clear-override" id="material-clear-override">Clear</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <button class="emergency-stop emergency-stop-fixed" id="emergency-stop-fixed">
+            Emergency Stop
+        </button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

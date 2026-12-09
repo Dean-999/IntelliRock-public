@@ -1,0 +1,30 @@
+{
+  "run_id": "20260110_161629",
+  "date": "2026-01-10",
+  "operator": "Dean Shen",
+
+  "material": "granite",
+  "environment": "indoor",
+  "location_notes": "Trial 4, Experiment 2 (door open + fan on)",
+
+  "grinding": {
+    "method": "manual",
+    "duration_seconds": "TODO",
+    "notes": "Standard grinding with door open and fan running"
+  },
+
+  "sampling": {
+    "sensor": "PMS5003",
+    "sampling_rate_hz": 2,
+    "data_format": "CSV"
+  },
+
+  "outcome": {
+    "result": "PASS",
+    "baseline_valid": true,
+    "scientific_window_detected": true,
+    "failure_reason": null
+  },
+
+  "notes": "Trial 4 run with forced air circulation. TODO: Extract detailed metrics from experiment summary."
+}

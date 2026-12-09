@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IntelliRock - Feedback</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h1 class="logo">IntelliRock</h1>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="../dashboard/index.html" class="nav-item" data-page="dashboard">
+                <div class="nav-icon-circle">
+                    <img src="../dashboard/images/home.svg" alt="Dashboard" class="nav-icon">
+                </div>
+                <span class="nav-text">Dashboard</span>
+            </a>
+            <a href="index.html" class="nav-item active" data-page="feedback">
+                <div class="nav-icon-circle">
+                    <img src="../dashboard/images/feedback.svg" alt="Feedback" class="nav-icon">
+                </div>
+                <span class="nav-text">Feedback</span>
+            </a>
+            <a href="../configuration/index.html" class="nav-item" data-page="configuration">
+                <div class="nav-icon-circle">
+                    <img src="../dashboard/images/configuration.svg" alt="Configuration" class="nav-icon">
+                </div>
+                <span class="nav-text">configuration</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-container">
+        <!-- Top Status Bar -->
+        <header class="status-bar">
+            <div class="status-item">
+                <div class="status-label">Connection Status</div>
+                <div class="status-value">
+                    <span class="status-dot green" id="connection-status-dot"></span>
+                    <span id="connection-status">Connected</span>
+                </div>
+            </div>
+            <div class="status-item">
+                <div class="status-label">System Mode</div>
+                <div class="status-value">
+                    <span class="status-dot gray" id="system-mode-dot"></span>
+                    <span id="system-mode">Idle</span>
+                </div>
+            </div>
+            <div class="status-item">
+                <div class="status-label">Key Sensor</div>
+                <div class="status-value">
+                    <span class="status-dot green" id="key-sensor-dot"></span>
+                    <span id="key-sensor">PMS5003</span> <span id="pm-value"></span>
+                </div>
+            </div>
+            <div class="status-item user-profile">
+                <img src="../dashboard/images/avatar.svg" alt="User" class="profile-pic">
+                <span class="profile-name">Dean</span>
+            </div>
+        </header>
+
+        <!-- Feedback Content Area -->
+        <div class="feedback-area">
+            <h2 class="section-title">Feedback & Observation</h2>
+            
+            <div class="feedback-grid">
+                <!-- Camera Preview Card -->
+                <div class="feedback-card camera-preview-card">
+                    <div class="card-title-row">
+                        <h3 class="card-title">Camera Preview</h3>
+                        <span class="status-dot green" id="camera-preview-led"></span>
+                    </div>
+                    <div class="camera-preview-large">
+                        <div class="camera-preview-content" id="camera-preview-content">
+                            <div class="camera-preview-placeholder">No image available</div>
+                        </div>
+                    </div>
+                    <div class="camera-controls">
+                        <button class="btn btn-capture" id="camera-capture-btn">Take Picture</button>
+                        <div class="camera-info" id="camera-info"></div>
+                    </div>
+                </div>
+
+                <!-- Logs and Feedback Card -->
+                <div class="feedback-card logs-feedback-card">
+                    <div class="card-title-row">
+                        <h3 class="card-title">Logs & Feedback</h3>
+                        <span class="status-dot green" id="logs-led"></span>
+                    </div>
+                    <div class="logs-content-large" id="logs-content">
+                        <!-- Log entries will be dynamically added here -->
+                    </div>
+                </div>
+
+                <!-- History Records Card -->
+                <div class="feedback-card history-card">
+                    <div class="card-title-row">
+                        <h3 class="card-title">History</h3>
+                        <span class="status-dot gray" id="history-led"></span>
+                    </div>
+                    <div class="history-content" id="history-content">
+                        <div class="history-placeholder">No history records</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

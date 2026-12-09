@@ -1,0 +1,30 @@
+{
+  "run_id": "20251230_231808",
+  "date": "2025-12-30",
+  "operator": "Dean Shen",
+
+  "material": "quartz",
+  "environment": "window",
+  "location_notes": "Trial 3, Experiment 2 (window open)",
+
+  "grinding": {
+    "method": "manual",
+    "duration_seconds": 226,
+    "notes": "Standard grinding procedure with window open"
+  },
+
+  "sampling": {
+    "sensor": "PMS5003",
+    "sampling_rate_hz": 2,
+    "data_format": "CSV"
+  },
+
+  "outcome": {
+    "result": "PASS",
+    "baseline_valid": true,
+    "scientific_window_detected": true,
+    "failure_reason": null
+  },
+
+  "notes": "Baseline mean: 44.8 µg/m³, std: 0.94. Weather: Fog, 12°C, 77% humidity."
+}

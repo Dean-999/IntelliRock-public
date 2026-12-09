@@ -1,0 +1,30 @@
+{
+  "run_id": "20251231_030623",
+  "date": "2025-12-31",
+  "operator": "Dean Shen",
+
+  "material": "sandstone",
+  "environment": "outdoor",
+  "location_notes": "Trial 3, Experiment 3 (outdoor conditions)",
+
+  "grinding": {
+    "method": "manual",
+    "duration_seconds": 232,
+    "notes": "Standard grinding procedure outdoors"
+  },
+
+  "sampling": {
+    "sensor": "PMS5003",
+    "sampling_rate_hz": 2,
+    "data_format": "CSV"
+  },
+
+  "outcome": {
+    "result": "PASS",
+    "baseline_valid": true,
+    "scientific_window_detected": true,
+    "failure_reason": null
+  },
+
+  "notes": "Baseline mean: 64.9 µg/m³, std: 1.63. Weather: Scattered clouds, 12°C, 67% humidity."
+}

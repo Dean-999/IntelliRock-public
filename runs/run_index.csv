@@ -1,0 +1,13 @@
+run_id,material,environment,result,baseline_valid,scientific_window_detected,notes
+20251230_214959,granite,indoor,PASS,true,true,Trial 3 Exp1 normal indoor conditions
+20251230_221055,sandstone,indoor,PASS,true,true,Trial 3 Exp1 normal indoor conditions
+20251230_231808,quartz,window,PASS,true,true,Trial 3 Exp2 window open
+20251230_233135,iron_ore,window,PASS,true,true,Trial 3 Exp2 window open
+20251231_024151,granite,outdoor,PASS,true,true,Trial 3 Exp3 outdoor conditions
+20251231_030623,sandstone,outdoor,PASS,true,true,Trial 3 Exp3 outdoor conditions
+20251231_042844,gypsum,indoor,PASS,true,true,Trial 3 Exp4 sharp head + hard force
+20260102_091353,rock_salt,indoor,PASS,true,true,Trial 3 Exp4 sharp head + hard force
+20260110_154244,quartz,indoor,PASS,true,true,Trial 4 Exp1 normal indoor conditions
+20260110_161629,granite,indoor,PASS,true,true,Trial 4 Exp2 door open + fan on
+20260110_173045,sandstone,indoor,PASS,true,true,Trial 4 Exp3 sharp + hard press
+20260110_152032,granite,indoor,FAIL,false,false,Trial 4 Exp1 FAILED - baseline_not_pass

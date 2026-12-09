@@ -1,0 +1,30 @@
+{
+  "run_id": "20260110_173045",
+  "date": "2026-01-10",
+  "operator": "Dean Shen",
+
+  "material": "sandstone",
+  "environment": "indoor",
+  "location_notes": "Trial 4, Experiment 3 (sharp head + hard press)",
+
+  "grinding": {
+    "method": "manual",
+    "duration_seconds": "TODO",
+    "notes": "Sharp grinding head with hard press force"
+  },
+
+  "sampling": {
+    "sensor": "PMS5003",
+    "sampling_rate_hz": 2,
+    "data_format": "CSV"
+  },
+
+  "outcome": {
+    "result": "PASS",
+    "baseline_valid": true,
+    "scientific_window_detected": true,
+    "failure_reason": null
+  },
+
+  "notes": "Trial 4 run with modified grinding technique. TODO: Extract detailed metrics from experiment summary."
+}

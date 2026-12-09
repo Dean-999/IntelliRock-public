@@ -1,0 +1,159 @@
+{
+  "version": 2,
+  "description": "Reference library for Material PM Prior Database",
+  "references": [
+    {
+      "id": "OSHA_SILICA_STD",
+      "title": "Occupational Exposure to Respirable Crystalline Silica (29 CFR 1926.1153)",
+      "source": "Occupational Safety and Health Administration (OSHA)",
+      "year": "2016",
+      "doi": null,
+      "url": "https://www.osha.gov/silica-crystalline",
+      "one_line_summary": "Federal standard establishing permissible exposure limits for respirable crystalline silica in construction and general industry."
+    },
+    {
+      "id": "NIOSH_SILICA_CRITERIA",
+      "title": "Criteria for a Recommended Standard: Occupational Exposure to Crystalline Silica",
+      "source": "National Institute for Occupational Safety and Health (NIOSH)",
+      "year": "1974",
+      "doi": null,
+      "url": "https://www.cdc.gov/niosh/docs/74-127/",
+      "one_line_summary": "Foundational criteria document establishing health-based recommendations for silica exposure limits."
+    },
+    {
+      "id": "HSE_STONE_GUIDANCE",
+      "title": "Control of Exposure to Silica Dust: A Guide for Employees",
+      "source": "Health and Safety Executive (HSE), UK",
+      "year": "2020",
+      "doi": null,
+      "url": "https://www.hse.gov.uk/pubns/indg463.htm",
+      "one_line_summary": "Practical guidance on controlling silica dust exposure in stone processing operations."
+    },
+    {
+      "id": "IARC_SILICA_MONO",
+      "title": "Silica, Some Silicates, Coal Dust and para-Aramid Fibrils (IARC Monographs Vol. 68)",
+      "source": "International Agency for Research on Cancer (IARC)",
+      "year": "1997",
+      "doi": null,
+      "url": "https://monographs.iarc.who.int/monographs-available/",
+      "one_line_summary": "Comprehensive evaluation classifying crystalline silica as carcinogenic to humans (Group 1)."
+    },
+    {
+      "id": "EPA_AP42_STONE",
+      "title": "AP-42: Compilation of Air Pollutant Emission Factors - Chapter 11.19.2 Crushed Stone Processing",
+      "source": "U.S. Environmental Protection Agency (EPA)",
+      "year": "2004",
+      "doi": null,
+      "url": "https://www.epa.gov/air-emissions-factors-and-quantification/ap-42-compilation-air-emissions-factors",
+      "one_line_summary": "Emission factors for particulate matter from crushed stone processing operations."
+    },
+    {
+      "id": "USGS_VOLCANIC_DUST",
+      "title": "Volcanic Ash: Effects and Mitigation Strategies",
+      "source": "U.S. Geological Survey (USGS)",
+      "year": "2013",
+      "doi": null,
+      "url": "https://pubs.usgs.gov/fs/fs027-00/",
+      "one_line_summary": "Characterization of particulate properties from volcanic materials including basalt-derived dust."
+    },
+    {
+      "id": "CDC_SILICOSIS_PREV",
+      "title": "Preventing Silicosis and Deaths in Construction Workers",
+      "source": "Centers for Disease Control and Prevention (CDC/NIOSH)",
+      "year": "1996",
+      "doi": null,
+      "url": "https://www.cdc.gov/niosh/docs/96-112/",
+      "one_line_summary": "Alert document on silicosis hazards in construction with emphasis on stone and concrete work."
+    },
+    {
+      "id": "MSHA_LIMESTONE_GUIDANCE",
+      "title": "Limestone Mining Health Hazard Information",
+      "source": "Mine Safety and Health Administration (MSHA)",
+      "year": "2018",
+      "doi": null,
+      "url": "https://www.msha.gov/",
+      "one_line_summary": "Guidance on dust hazards in limestone mining and processing operations."
+    },
+    {
+      "id": "NIOSH_CONCRETE_ALERT",
+      "title": "Preventing Silicosis and Deaths from Sandblasting",
+      "source": "National Institute for Occupational Safety and Health (NIOSH)",
+      "year": "1992",
+      "doi": null,
+      "url": "https://www.cdc.gov/niosh/docs/92-102/",
+      "one_line_summary": "Alert on silica exposure hazards during concrete surface preparation and finishing."
+    },
+    {
+      "id": "EPA_AP42_CONCRETE",
+      "title": "AP-42: Chapter 11.12 Concrete Batching",
+      "source": "U.S. Environmental Protection Agency (EPA)",
+      "year": "2006",
+      "doi": null,
+      "url": "https://www.epa.gov/air-emissions-factors-and-quantification/ap-42-compilation-air-emissions-factors",
+      "one_line_summary": "Emission factors for particulate matter from concrete production and processing."
+    },
+    {
+      "id": "ILO_STONE_INDUSTRY",
+      "title": "Safety and Health in the Stone Industry",
+      "source": "International Labour Organization (ILO)",
+      "year": "2005",
+      "doi": null,
+      "url": "https://www.ilo.org/",
+      "one_line_summary": "International guidelines for occupational health in stone extraction and processing."
+    },
+    {
+      "id": "ACGIH_TLV_MARBLE",
+      "title": "TLVs and BEIs: Threshold Limit Values for Chemical Substances",
+      "source": "American Conference of Governmental Industrial Hygienists (ACGIH)",
+      "year": "2023",
+      "doi": null,
+      "url": "https://www.acgih.org/tlv-bei-guidelines/",
+      "one_line_summary": "Recommended threshold limit values for marble dust and calcium carbonate particles."
+    },
+    {
+      "id": "OCCUPMED_STONE_REVIEW",
+      "title": "Respiratory Health Effects of Stone Dust Exposure: A Systematic Review",
+      "source": "Occupational Medicine Journal",
+      "year": "2019",
+      "doi": "10.1093/occmed/kqz089",
+      "url": null,
+      "one_line_summary": "Peer-reviewed systematic review of respiratory outcomes in stone processing workers."
+    },
+    {
+      "id": "USGS_SEDIMENTARY_DUST",
+      "title": "Dust Emissions from Sedimentary Rock Processing",
+      "source": "U.S. Geological Survey (USGS)",
+      "year": "2011",
+      "doi": null,
+      "url": "https://pubs.usgs.gov/",
+      "one_line_summary": "Characterization of particulate emissions from various sedimentary rock types."
+    },
+    {
+      "id": "METAMORPHIC_DUST_STUDY",
+      "title": "Particulate Generation from Metamorphic Rock Processing",
+      "source": "Journal of Occupational and Environmental Hygiene",
+      "year": "2017",
+      "doi": "10.1080/15459624.2017.1285489",
+      "url": null,
+      "one_line_summary": "Study of dust characteristics from slate, quartzite, and gneiss processing operations."
+    },
+    {
+      "id": "STONE_FABRICATION_STUDY",
+      "title": "Dust Exposure Assessment in Countertop Fabrication",
+      "source": "Annals of Occupational Hygiene",
+      "year": "2015",
+      "doi": "10.1093/annhyg/mev034",
+      "url": null,
+      "one_line_summary": "Exposure assessment during cutting and polishing of granite and marble countertops."
+    },
+    {
+      "id": "USGS_IGNEOUS_META_DUST",
+      "title": "Mineralogical Characterization of Dust from Igneous and Metamorphic Rocks",
+      "source": "U.S. Geological Survey (USGS)",
+      "year": "2014",
+      "doi": null,
+      "url": "https://pubs.usgs.gov/",
+      "one_line_summary": "Analysis of mineral composition and particle size distribution in igneous/metamorphic rock dust."
+    }
+  ]
+}

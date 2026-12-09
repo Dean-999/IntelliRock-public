@@ -1,0 +1,30 @@
+{
+  "run_id": "20251231_042844",
+  "date": "2025-12-31",
+  "operator": "Dean Shen",
+
+  "material": "gypsum",
+  "environment": "indoor",
+  "location_notes": "Trial 3, Experiment 4 (sharp head + hard force grinding)",
+
+  "grinding": {
+    "method": "manual",
+    "duration_seconds": 236,
+    "notes": "Sharp grinding head with hard force applied"
+  },
+
+  "sampling": {
+    "sensor": "PMS5003",
+    "sampling_rate_hz": 2,
+    "data_format": "CSV"
+  },
+
+  "outcome": {
+    "result": "PASS",
+    "baseline_valid": true,
+    "scientific_window_detected": true,
+    "failure_reason": null
+  },
+
+  "notes": "Baseline mean: 15.9 µg/m³, std: 0.54. Weather: Scattered clouds, 11°C, 72% humidity."
+}

@@ -1,0 +1,30 @@
+{
+  "run_id": "20260110_154244",
+  "date": "2026-01-10",
+  "operator": "Dean Shen",
+
+  "material": "quartz",
+  "environment": "indoor",
+  "location_notes": "Trial 4, Experiment 1 (normal indoor conditions)",
+
+  "grinding": {
+    "method": "manual",
+    "duration_seconds": "TODO",
+    "notes": "Standard grinding procedure"
+  },
+
+  "sampling": {
+    "sensor": "PMS5003",
+    "sampling_rate_hz": 2,
+    "data_format": "CSV"
+  },
+
+  "outcome": {
+    "result": "PASS",
+    "baseline_valid": true,
+    "scientific_window_detected": true,
+    "failure_reason": null
+  },
+
+  "notes": "Trial 4 run. TODO: Extract detailed metrics from experiment summary."
+}

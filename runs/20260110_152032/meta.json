@@ -1,0 +1,30 @@
+{
+  "run_id": "20260110_152032",
+  "date": "2026-01-10",
+  "operator": "Dean Shen",
+
+  "material": "granite",
+  "environment": "indoor",
+  "location_notes": "Trial 4, Experiment 1 (normal) - FAILED RUN",
+
+  "grinding": {
+    "method": "manual",
+    "duration_seconds": "TODO",
+    "notes": "Standard grinding procedure"
+  },
+
+  "sampling": {
+    "sensor": "PMS5003",
+    "sampling_rate_hz": 2,
+    "data_format": "CSV"
+  },
+
+  "outcome": {
+    "result": "FAIL",
+    "baseline_valid": false,
+    "scientific_window_detected": false,
+    "failure_reason": "baseline_not_pass"
+  },
+
+  "notes": "Failed run - baseline did not meet validity criteria. Included for completeness and failure analysis."
+}

@@ -1,0 +1,26 @@
+# FastAPI Backend Requirements
+# Core
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+httpx>=0.25.0
+
+# Optional: Raspberry Pi sensor libraries (uncomment when deploying to Pi)
+# pms5003>=0.0.6
+# smbus2>=0.4.0
+# bme280>=0.2.0
+# adafruit-circuitpython-tsl2591>=1.3.0
+
+# Optional: Hardware control (servo, LED, camera) - Manual operation only
+# IMPORTANT: These are for MANUAL control via API, NOT automated QC loop
+# Uncomment when deploying to Raspberry Pi with hardware
+# gpiozero>=2.0.1        # High-level GPIO interface with mock support
+# pigpio>=1.78           # Precise PWM for servo control
+# picamera2>=0.3.0       # Raspberry Pi Camera Module interface
+# Pillow>=10.0.0         # Image processing (also used for mock images)

@@ -1,0 +1,24 @@
+{
+  "name": "IntelliRock Material PM Prior Database",
+  "version": 2,
+  "build_date": "2026-01-19",
+  "description": "Evidence-graded material priors for Vision Side Valve consistency checking",
+  "schema_version": "1.0.0",
+  "contents": {
+    "materials_count": 10,
+    "priors_count": 20,
+    "references_count": 17,
+    "evidence_levels": {
+      "A": "Authority sources (OSHA, NIOSH, HSE, EPA, IARC)",
+      "B": "Peer-reviewed publications and established industry guidance",
+      "C": "Expert consensus and general geological knowledge"
+    },
+    "a_level_materials": ["granite", "sandstone", "quartzite", "concrete"],
+    "min_refs_per_prior": 2
+  },
+  "files": {
+    "material_priors_seed.json": "Material and prior definitions",
+    "references_seed.json": "Reference library with citations",
+    "seed_manifest.json": "This manifest file"
+  }
+}

@@ -1,0 +1,1 @@
+"""IntelliRock Dashboard Backend."""

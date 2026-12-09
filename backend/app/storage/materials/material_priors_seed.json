@@ -1,0 +1,268 @@
+{
+  "version": 2,
+  "description": "Evidence-Graded Material PM Prior Database for IntelliRock Vision Side Valve",
+  "materials": [
+    {
+      "id": "granite",
+      "display_name": "Granite",
+      "family": "silicate",
+      "notes": "Coarse-grained igneous rock composed of quartz, feldspar, and mica. High crystalline silica content."
+    },
+    {
+      "id": "basalt",
+      "display_name": "Basalt",
+      "family": "silicate",
+      "notes": "Fine-grained volcanic rock. Dense structure with lower friability than sedimentary rocks."
+    },
+    {
+      "id": "sandstone",
+      "display_name": "Sandstone",
+      "family": "silicate",
+      "notes": "Sedimentary rock composed of sand-sized mineral grains. High crystalline silica dust hazard."
+    },
+    {
+      "id": "limestone",
+      "display_name": "Limestone",
+      "family": "carbonate",
+      "notes": "Sedimentary calcium carbonate rock. Highly friable, generates significant fine particulates."
+    },
+    {
+      "id": "shale",
+      "display_name": "Shale",
+      "family": "mixed",
+      "notes": "Fine-grained sedimentary rock. Layered structure produces varied particulate sizes."
+    },
+    {
+      "id": "marble",
+      "display_name": "Marble",
+      "family": "carbonate",
+      "notes": "Metamorphosed limestone. Produces calcium carbonate dust; less friable than limestone."
+    },
+    {
+      "id": "quartzite",
+      "display_name": "Quartzite",
+      "family": "silicate",
+      "notes": "Metamorphosed sandstone. Very hard; fracturing produces fine crystalline silica particles."
+    },
+    {
+      "id": "slate",
+      "display_name": "Slate",
+      "family": "mixed",
+      "notes": "Fine-grained metamorphic rock. Cleaves along planes; mixed silicate composition."
+    },
+    {
+      "id": "gneiss",
+      "display_name": "Gneiss",
+      "family": "silicate",
+      "notes": "Banded metamorphic rock with quartz and feldspar. Variable dust generation by composition."
+    },
+    {
+      "id": "concrete",
+      "display_name": "Concrete / Engineered Stone",
+      "family": "mixed",
+      "notes": "Artificial aggregate-cement composite. Often contains crystalline silica; variable dust profiles."
+    }
+  ],
+  "priors": [
+    {
+      "id": "granite_abrasion",
+      "material_id": "granite",
+      "process": "abrasion",
+      "dust_tendency": "medium",
+      "expected_pattern": "sustained elevation with periodic spikes",
+      "statement": "Granite abrasion produces moderate respirable crystalline silica dust. Expect sustained PM elevation above baseline during active processing with intermittent spikes during aggressive contact.",
+      "evidence_level": "A",
+      "ref_ids": ["OSHA_SILICA_STD", "NIOSH_SILICA_CRITERIA", "HSE_STONE_GUIDANCE"]
+    },
+    {
+      "id": "granite_grinding",
+      "material_id": "granite",
+      "process": "grinding",
+      "dust_tendency": "high",
+      "expected_pattern": "rapid elevation with high peaks",
+      "statement": "Grinding operations on granite generate significant respirable dust with high silica content. Rapid PM increases expected; peaks correlate with grinding intensity.",
+      "evidence_level": "A",
+      "ref_ids": ["NIOSH_SILICA_CRITERIA", "IARC_SILICA_MONO"]
+    },
+    {
+      "id": "basalt_abrasion",
+      "material_id": "basalt",
+      "process": "abrasion",
+      "dust_tendency": "low",
+      "expected_pattern": "modest elevation",
+      "statement": "Basalt's dense, fine-grained structure results in lower friability. Abrasion produces modest PM elevation compared to coarser-grained or sedimentary rocks.",
+      "evidence_level": "B",
+      "ref_ids": ["USGS_VOLCANIC_DUST", "EPA_AP42_STONE"]
+    },
+    {
+      "id": "basalt_grinding",
+      "material_id": "basalt",
+      "process": "grinding",
+      "dust_tendency": "medium",
+      "expected_pattern": "moderate sustained elevation",
+      "statement": "Grinding basalt produces moderate dust levels. Dense matrix resists fragmentation but mechanical grinding overcomes cohesion, generating respirable particles.",
+      "evidence_level": "B",
+      "ref_ids": ["USGS_VOLCANIC_DUST", "OCCUPMED_STONE_REVIEW"]
+    },
+    {
+      "id": "sandstone_abrasion",
+      "material_id": "sandstone",
+      "process": "abrasion",
+      "dust_tendency": "high",
+      "expected_pattern": "rapid sustained elevation",
+      "statement": "Sandstone is a primary source of crystalline silica dust. Even light abrasion releases cemented quartz grains as respirable particles. High PM expected.",
+      "evidence_level": "A",
+      "ref_ids": ["OSHA_SILICA_STD", "NIOSH_SILICA_CRITERIA", "CDC_SILICOSIS_PREV"]
+    },
+    {
+      "id": "sandstone_cutting",
+      "material_id": "sandstone",
+      "process": "cutting",
+      "dust_tendency": "high",
+      "expected_pattern": "high spikes during cuts",
+      "statement": "Cutting sandstone generates significant respirable crystalline silica. Dry cutting creates hazardous dust plumes with rapid PM spikes.",
+      "evidence_level": "A",
+      "ref_ids": ["OSHA_SILICA_STD", "HSE_STONE_GUIDANCE"]
+    },
+    {
+      "id": "limestone_abrasion",
+      "material_id": "limestone",
+      "process": "abrasion",
+      "dust_tendency": "high",
+      "expected_pattern": "sustained high elevation",
+      "statement": "Limestone is highly friable and generates substantial calcium carbonate particulates during abrasion. Sustained elevated PM levels expected throughout processing.",
+      "evidence_level": "B",
+      "ref_ids": ["EPA_AP42_STONE", "MSHA_LIMESTONE_GUIDANCE"]
+    },
+    {
+      "id": "limestone_grinding",
+      "material_id": "limestone",
+      "process": "grinding",
+      "dust_tendency": "high",
+      "expected_pattern": "very high sustained elevation",
+      "statement": "Limestone grinding produces very high particulate loads due to material friability. Fine calcium carbonate dust disperses readily.",
+      "evidence_level": "B",
+      "ref_ids": ["EPA_AP42_STONE", "MSHA_LIMESTONE_GUIDANCE"]
+    },
+    {
+      "id": "shale_abrasion",
+      "material_id": "shale",
+      "process": "abrasion",
+      "dust_tendency": "medium",
+      "expected_pattern": "variable elevation by layer",
+      "statement": "Shale abrasion produces variable dust depending on composition and layer exposure. Mixed silicate-clay content creates moderate PM levels.",
+      "evidence_level": "B",
+      "ref_ids": ["USGS_SEDIMENTARY_DUST", "OCCUPMED_STONE_REVIEW"]
+    },
+    {
+      "id": "shale_general",
+      "material_id": "shale",
+      "process": "general",
+      "dust_tendency": "medium",
+      "expected_pattern": "moderate baseline with layer-dependent spikes",
+      "statement": "General shale processing creates moderate dust with variability based on stratigraphic layer and clay/silica ratio.",
+      "evidence_level": "C",
+      "ref_ids": ["USGS_SEDIMENTARY_DUST", "OCCUPMED_STONE_REVIEW"]
+    },
+    {
+      "id": "marble_abrasion",
+      "material_id": "marble",
+      "process": "abrasion",
+      "dust_tendency": "medium",
+      "expected_pattern": "moderate sustained elevation",
+      "statement": "Marble abrasion generates calcium carbonate dust at moderate levels. Metamorphic recrystallization reduces friability compared to limestone.",
+      "evidence_level": "B",
+      "ref_ids": ["ILO_STONE_INDUSTRY", "ACGIH_TLV_MARBLE"]
+    },
+    {
+      "id": "marble_cutting",
+      "material_id": "marble",
+      "process": "cutting",
+      "dust_tendency": "medium",
+      "expected_pattern": "spikes during cut, rapid settling",
+      "statement": "Cutting marble produces moderate dust with particle sizes that settle relatively quickly. Wet cutting significantly reduces airborne PM.",
+      "evidence_level": "B",
+      "ref_ids": ["ILO_STONE_INDUSTRY", "STONE_FABRICATION_STUDY"]
+    },
+    {
+      "id": "quartzite_abrasion",
+      "material_id": "quartzite",
+      "process": "abrasion",
+      "dust_tendency": "medium",
+      "expected_pattern": "moderate elevation with fine particle fraction",
+      "statement": "Quartzite abrasion produces moderate PM levels but with high respirable crystalline silica fraction. Hardness resists fragmentation but creates fine particles when fractured.",
+      "evidence_level": "B",
+      "ref_ids": ["NIOSH_SILICA_CRITERIA", "METAMORPHIC_DUST_STUDY"]
+    },
+    {
+      "id": "quartzite_grinding",
+      "material_id": "quartzite",
+      "process": "grinding",
+      "dust_tendency": "high",
+      "expected_pattern": "high sustained elevation",
+      "statement": "Grinding quartzite generates significant crystalline silica dust despite material hardness. Energy-intensive fracturing releases fine respirable particles.",
+      "evidence_level": "A",
+      "ref_ids": ["OSHA_SILICA_STD", "NIOSH_SILICA_CRITERIA"]
+    },
+    {
+      "id": "slate_abrasion",
+      "material_id": "slate",
+      "process": "abrasion",
+      "dust_tendency": "medium",
+      "expected_pattern": "moderate with layered release",
+      "statement": "Slate abrasion produces moderate dust levels. Foliated structure creates directional dust release patterns along cleavage planes.",
+      "evidence_level": "C",
+      "ref_ids": ["METAMORPHIC_DUST_STUDY", "OCCUPMED_STONE_REVIEW"]
+    },
+    {
+      "id": "slate_cutting",
+      "material_id": "slate",
+      "process": "cutting",
+      "dust_tendency": "low",
+      "expected_pattern": "low with clean breaks along cleavage",
+      "statement": "Slate cutting along natural cleavage produces minimal dust. Cross-grain cutting generates more particulates.",
+      "evidence_level": "C",
+      "ref_ids": ["METAMORPHIC_DUST_STUDY", "ILO_STONE_INDUSTRY"]
+    },
+    {
+      "id": "gneiss_abrasion",
+      "material_id": "gneiss",
+      "process": "abrasion",
+      "dust_tendency": "medium",
+      "expected_pattern": "variable by mineral band",
+      "statement": "Gneiss abrasion produces variable dust depending on which mineral bands are exposed. Quartz-rich zones generate more silica dust.",
+      "evidence_level": "B",
+      "ref_ids": ["METAMORPHIC_DUST_STUDY", "USGS_IGNEOUS_META_DUST"]
+    },
+    {
+      "id": "gneiss_grinding",
+      "material_id": "gneiss",
+      "process": "grinding",
+      "dust_tendency": "medium",
+      "expected_pattern": "sustained moderate elevation",
+      "statement": "Grinding gneiss produces sustained moderate PM levels. Mixed mineralogy creates heterogeneous particle composition.",
+      "evidence_level": "C",
+      "ref_ids": ["USGS_IGNEOUS_META_DUST", "METAMORPHIC_DUST_STUDY"]
+    },
+    {
+      "id": "concrete_abrasion",
+      "material_id": "concrete",
+      "process": "abrasion",
+      "dust_tendency": "high",
+      "expected_pattern": "high sustained elevation",
+      "statement": "Concrete abrasion releases significant respirable crystalline silica from aggregate and cement matrix. High PM levels sustained during processing.",
+      "evidence_level": "A",
+      "ref_ids": ["OSHA_SILICA_STD", "NIOSH_CONCRETE_ALERT", "EPA_AP42_CONCRETE"]
+    },
+    {
+      "id": "concrete_grinding",
+      "material_id": "concrete",
+      "process": "grinding",
+      "dust_tendency": "high",
+      "expected_pattern": "very high with rapid spikes",
+      "statement": "Concrete grinding is a primary silica exposure hazard. Dry grinding produces very high PM concentrations with respirable crystalline silica.",
+      "evidence_level": "A",
+      "ref_ids": ["OSHA_SILICA_STD", "NIOSH_CONCRETE_ALERT", "CDC_SILICOSIS_PREV"]
+    }
+  ]
+}

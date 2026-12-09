@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IntelliRock - Configuration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h1 class="logo">IntelliRock</h1>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="../dashboard/index.html" class="nav-item" data-page="dashboard">
+                <div class="nav-icon-circle">
+                    <img src="../dashboard/images/home.svg" alt="Dashboard" class="nav-icon">
+                </div>
+                <span class="nav-text">Dashboard</span>
+            </a>
+            <a href="../feedback/index.html" class="nav-item" data-page="feedback">
+                <div class="nav-icon-circle">
+                    <img src="../dashboard/images/feedback.svg" alt="Feedback" class="nav-icon">
+                </div>
+                <span class="nav-text">Feedback</span>
+            </a>
+            <a href="index.html" class="nav-item active" data-page="configuration">
+                <div class="nav-icon-circle">
+                    <img src="../dashboard/images/configuration.svg" alt="Configuration" class="nav-icon">
+                </div>
+                <span class="nav-text">configuration</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-container">
+        <!-- Top Status Bar -->
+        <header class="status-bar">
+            <div class="status-item">
+                <div class="status-label">Connection Status</div>
+                <div class="status-value">
+                    <span class="status-dot green" id="connection-status-dot"></span>
+                    <span id="connection-status">Connected</span>
+                </div>
+            </div>
+            <div class="status-item">
+                <div class="status-label">System Mode</div>
+                <div class="status-value">
+                    <span class="status-dot gray" id="system-mode-dot"></span>
+                    <span id="system-mode">Idle</span>
+                </div>
+            </div>
+            <div class="status-item">
+                <div class="status-label">Key Sensor</div>
+                <div class="status-value">
+                    <span class="status-dot green" id="key-sensor-dot"></span>
+                    <span id="key-sensor">PMS5003</span> <span id="pm-value"></span>
+                </div>
+            </div>
+            <div class="status-item user-profile">
+                <img src="../dashboard/images/avatar.svg" alt="User" class="profile-pic">
+                <span class="profile-name">Dean</span>
+            </div>
+        </header>
+
+        <!-- Configuration Content Area -->
+        <div class="configuration-area">
+            <h2 class="section-title">Configuration</h2>
+            
+            <div class="config-grid">
+                <!-- Parameter Configuration Card -->
+                <div class="config-card parameters-card">
+                    <div class="card-title-row">
+                        <h3 class="card-title">Parameter Configuration</h3>
+                        <span class="status-dot green" id="parameters-led"></span>
+                    </div>
+                    <div class="parameters-content">
+                        <div class="parameter-group">
+                            <label class="parameter-label">Grinding Duration (seconds)</label>
+                            <input type="number" class="parameter-input" id="grinding-duration" value="60" min="1" max="600">
+                        </div>
+                        <div class="parameter-group">
+                            <label class="parameter-label">Servo Move Duration (ms)</label>
+                            <input type="number" class="parameter-input" id="servo-duration" value="750" min="100" max="5000">
+                        </div>
+                        <div class="parameter-group">
+                            <label class="parameter-label">Camera Capture Delay (ms)</label>
+                            <input type="number" class="parameter-input" id="camera-delay" value="800" min="100" max="5000">
+                        </div>
+                        <div class="parameter-group">
+                            <label class="parameter-label">Status Update Interval (ms)</label>
+                            <input type="number" class="parameter-input" id="update-interval" value="1000" min="100" max="10000">
+                        </div>
+                        <div class="config-actions">
+                            <button class="btn btn-save" id="save-parameters">Save Parameters</button>
+                            <button class="btn btn-reset" id="reset-parameters">Reset to Default</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- System Information Card -->
+                <div class="config-card system-info-card">
+                    <div class="card-title-row">
+                        <h3 class="card-title">System Information</h3>
+                        <span class="status-dot green" id="system-info-led"></span>
+                    </div>
+                    <div class="system-info-content">
+                        <div class="info-item">
+                            <span class="info-label">System Version:</span>
+                            <span class="info-value" id="system-version">v1.0.0</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Hardware Model:</span>
+                            <span class="info-value" id="hardware-model">Raspberry Pi 4</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">OS Version:</span>
+                            <span class="info-value" id="os-version">Raspberry Pi OS</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Uptime:</span>
+                            <span class="info-value" id="uptime">0h 0m 0s</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Last Update:</span>
+                            <span class="info-value" id="last-update">Never</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Storage:</span>
+                            <span class="info-value" id="storage">-- / --</span>
+                        </div>
+                        <div class="config-actions">
+                            <button class="btn btn-refresh" id="refresh-system-info">Refresh Info</button>
+                            <button class="btn btn-update" id="check-updates">Check Updates</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
